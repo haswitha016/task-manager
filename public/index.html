@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <h1>Task Manager</h1>
+        <div id="auth-actions"></div>
+      </header>
+
+      <main class="app-main">
+        <section id="auth-panel" class="card auth-card">
+          <h2>Welcome</h2>
+          <div class="tabs">
+            <button id="show-login" class="tab active">Login</button>
+            <button id="show-register" class="tab">Register</button>
+          </div>
+
+          <form id="login-form" class="form-grid">
+            <label>Email<input type="email" id="login-email" required /></label>
+            <label>Password<input type="password" id="login-password" required /></label>
+            <button type="submit" class="btn btn-primary">Login</button>
+            <p class="form-help">No account? Register instead.</p>
+          </form>
+
+          <form id="register-form" class="form-grid hidden">
+            <label>Name<input type="text" id="register-name" required /></label>
+            <label>Email<input type="email" id="register-email" required /></label>
+            <label>Password<input type="password" id="register-password" required /></label>
+            <button type="submit" class="btn btn-primary">Register</button>
+          </form>
+        </section>
+
+        <section id="task-panel" class="hidden">
+          <div class="task-panel-header">
+            <div>
+              <h2>Your Tasks</h2>
+              <p id="user-greeting"></p>
+            </div>
+            <button id="btn-logout" class="btn btn-secondary">Logout</button>
+          </div>
+
+          <section class="card task-form-card">
+            <h3>New / Update Task</h3>
+            <form id="task-form" class="form-grid">
+              <input type="hidden" id="task-id" />
+              <label>Title<input id="task-title" type="text" required /></label>
+              <label>Description<textarea id="task-description" rows="4" required></textarea></label>
+              <label>Due date<input id="task-dueDate" type="date" /></label>
+              <label>Status
+                <select id="task-status">
+                  <option value="pending">Pending</option>
+                  <option value="in progress">In Progress</option>
+                  <option value="completed">Completed</option>
+                </select>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Task</button>
+                <button id="task-cancel" type="button" class="btn btn-secondary">Cancel</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card task-list-card">
+            <div class="task-list-toolbar">
+              <h3>Task List</h3>
+              <span id="task-count"></span>
+            </div>
+            <div id="task-list" class="task-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

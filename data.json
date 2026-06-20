@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "bbefa88e-65ff-4590-8429-ff831f88c778",
+      "name": "haswitha",
+      "email": "haswitha@gmail.com",
+      "passwordHash": "$2a$10$oCk3jn1pPpdi2QDguaynguKxty9mdVTlGQ8w4TOCZjTk2OtyqZdu6",
+      "createdAt": "2026-06-18T12:05:37.248Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "5e68c888-454e-4be7-81d9-8b088a9b1fe6",
+      "userId": "bbefa88e-65ff-4590-8429-ff831f88c778",
+      "title": "internship",
+      "description": "intership",
+      "dueDate": "2026-07-07",
+      "status": "pending",
+      "createdAt": "2026-06-18T12:06:16.030Z",
+      "updatedAt": "2026-06-18T12:06:16.030Z"
+    }
+  ]
+}
